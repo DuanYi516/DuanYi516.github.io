@@ -36,8 +36,18 @@ I have been fortunate to work with Prof. [Bing Su](https://gsai.ruc.edu.cn/bings
 
 ## 2026
 
+<div class='paper-box'><div class='paper-box-image'><div class="paper-thumb"><div class="paper-badge">Tech Report</div><img src='img/papers/rsi.png' alt="R3LM paper thumbnail" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
 
+[**The Last AI Built by Humans: Toward Genuine Recursive Self-Improvement**](http://arxiv.org/pdf/2609.11873)
 
+**Yi Duan**<sup>*</sup>, Ying Liu<sup>*</sup>, Zirui Tang<sup>*</sup>, ..., Xuanhe Zhou, Fan Wu
+
+**Technical Report 2026**    
+A roadmap toward genuine recursive self-improvement, organizing AI systems by how much responsibility they assume within the improvement loop—from executing predefined improvements to recursively improving the improvement process itself.
+<span class="pub-links"><a href="https://github.com/theseus-labs-rsi"><i class="fab fa-github"></i> Code</a></span>  
+</div>
+</div>
 
 
 <div class='paper-box'><div class='paper-box-image'><div class="paper-thumb"><div class="paper-badge">KDD 2026</div><img src='img/papers/r3lm.png' alt="R3LM paper thumbnail" width="100%"></div></div>
@@ -99,15 +109,6 @@ An end-to-end retrosynthesis planning framework that uses generative reasoning a
 <div class='paper-box'><div class='paper-box-image'><div class="paper-thumb"><div class="paper-badge">Tech Report</div><img src='img/papers/rsi.png' alt="R3LM paper thumbnail" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[**The Last AI Built by Humans: Toward Genuine Recursive Self-Improvement**](http://arxiv.org/pdf/2609.11873)
-
-**Yi Duan**<sup>*</sup>, Ying Liu<sup>*</sup>, Zirui Tang<sup>*</sup>, ..., Xuanhe Zhou, Fan Wu
-
-**Technical Report 2026**    
-A roadmap toward genuine recursive self-improvement, organizing AI systems by how much responsibility they assume within the improvement loop—from executing predefined improvements to recursively improving the improvement process itself.
-<span class="pub-links"><a href="https://github.com/theseus-labs-rsi"><i class="fab fa-github"></i> Code</a></span>  
-</div>
-</div>
 
 <span class='anchor' id='competitions'></span>
 
@@ -125,6 +126,17 @@ A roadmap toward genuine recursive self-improvement, organizing AI systems by ho
 <span class='anchor' id='Research Experience'></span>
 
 # Research Experience
+
+<div class="experience-item">
+  <div class="experience-logo"><img src="img/logos/ruc.png" alt="Renmin University of China logo"></div>
+  <div class="experience-text" markdown="1">
+**Research Assistant**, [Gaoling School of Artificial Intelligence, Renmin University of China](https://gsai.ruc.edu.cn/)  
+Beijing, China · Aug. 2024 - Now
+
+Worked on LLM reasoning and multimodal learning, leading R3LM and contributing to Prism. Research covered reasoning-informed regression, structured representation learning, multimodal information integration, and rigorous empirical evaluation. <!--leading to one ICLR 2026 Oral co-first-author paper and one KDD 2026 first-author paper. -->
+  </div>
+</div>
+
 
 <div class="experience-item">
   <div class="experience-logo"><img src="img/logos/sjtu.png" alt="Shanghai Jiao Tong University"></div>
@@ -162,12 +174,3 @@ Selected for the ["Shenlan" Visiting Program](https://www.bza.edu.cn/detail/ssks
 </div>
 
 
-<div class="experience-item">
-  <div class="experience-logo"><img src="img/logos/ruc.png" alt="Renmin University of China logo"></div>
-  <div class="experience-text" markdown="1">
-**Research Assistant**, [Gaoling School of Artificial Intelligence, Renmin University of China](https://gsai.ruc.edu.cn/)  
-Beijing, China · Aug. 2024 - Feb. 2026
-
-Worked on LLM reasoning and multimodal learning, leading R3LM and contributing to Prism. Research covered reasoning-informed regression, structured representation learning, multimodal information integration, and rigorous empirical evaluation. <!--leading to one ICLR 2026 Oral co-first-author paper and one KDD 2026 first-author paper. -->
-  </div>
-</div>
