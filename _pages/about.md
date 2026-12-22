@@ -106,8 +106,8 @@ An end-to-end retrosynthesis planning framework that uses generative reasoning a
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div class="paper-thumb"><div class="paper-badge">Tech Report</div><img src='img/papers/rsi.png' alt="R3LM paper thumbnail" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
+<!--<div class='paper-box'><div class='paper-box-image'><div class="paper-thumb"><div class="paper-badge">Tech Report</div><img src='img/papers/rsi.png' alt="R3LM paper thumbnail" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">-->
 
 
 <span class='anchor' id='competitions'></span>
